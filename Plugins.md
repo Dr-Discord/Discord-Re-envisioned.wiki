@@ -59,6 +59,21 @@ Currently the mod uses these items from the plugin object `onLoad`, `onStart`, `
 ### onSettings
 `onSettings` is ran once the gear icon on the addon card is clicked. 
 
+use ```{ showAddonSettings, setSize, progressDefault, preventDefault, size, defaultPrevented }```
+
+#### types
+> defaultPrevented: boolean
+> 
+> size: LARGE|MEDIUM|SMALL|DYNAMIC
+> 
+> preventDefault: () => false
+> 
+> progressDefault: () => true
+> 
+> setSize: (size:LARGE|MEDIUM|SMALL|DYNAMIC) => LARGE|MEDIUM|SMALL|DYNAMIC
+> 
+> showAddonSettings: () => void
+
 This function has one argument which is a function if the value of `onRan` is `true` it will not open the settings menu, either of `large`/`medium`/`small` (not case sensitive) it will open a modal that size
 
 ---
